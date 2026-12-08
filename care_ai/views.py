@@ -66,7 +66,15 @@ class AskAIView(APIView):
             )
 
         try:
-            ai_output, tokens_used = ask_ai(model, text, images, pdfs, prompt)
+            ai_output, tokens_used = ask_ai(
+                model,
+                text,
+                images,
+                pdfs,
+                prompt,
+                response_format=data.get("response_format"),
+                temperature=data.get("temperature"),
+            )
             usage.update_stats(
                 input_tokens=tokens_used["input"],
                 output_tokens=tokens_used["output"],
