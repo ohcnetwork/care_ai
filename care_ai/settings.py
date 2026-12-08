@@ -111,6 +111,8 @@ DEFAULTS = {
     "CARE_AI_SYSTEM_PROMPT": "",
     "CARE_AI_MAX_TOKENS": 2000,
     "CARE_AI_MAX_TOKENS_PARAM_NAME": "max_tokens",
+    # JSON: allowed model name -> LiteLLM options (api_base, api_key_env, extra_body, ...).
+    "CARE_AI_MODEL_CONFIG": "",
 }
 
 plugin_settings = PluginSettings(
